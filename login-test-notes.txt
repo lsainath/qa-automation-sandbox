@@ -1,0 +1,2 @@
+Test Case 1: Verify valid login redirects to dashboard.
+Test Case 2: Verify invalid password shows error message.
